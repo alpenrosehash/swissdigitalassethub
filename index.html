@@ -17,7 +17,7 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Rosa Suk",
-    "alternateName": ["Ji Young Suk", "Ji Young (Rosa) Suk"],
+    "alternateName": ["Ji Young Suk", "Ji Young (Rosa) Suk", "석지영"],
     "image": "Rosa_grey.png",
     "jobTitle": "Founder · Swiss–Korea Institutional Digital Assets Specialist",
     "url": "https://www.swissdigitalassethub.ch/",
@@ -535,10 +535,36 @@
       .brief-grid,.pathway-grid{grid-template-columns:1fr}.brief,.brief:nth-child(even){padding:30px 0 58px;border-right:0}.brief:nth-child(even) .brief-link{left:0}.path-step,.path-step:not(:first-child){padding:28px 0;border-right:0;border-bottom:1px solid #56645f;min-height:auto}.path-step h3{margin-top:30px}.market-row{grid-template-columns:1fr;gap:5px}
     }
 
-    .intelligence-status{font-size:14px;color:#596568;margin:-30px 0 22px;min-height:18px}
-    .brief .brief-link{cursor:pointer}
-    .brief .brief-meta{line-height:1.6}
-    .brief .brief-link:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+    /* News & Media */
+    .news-media{padding:128px 0;background:var(--paper);border-top:1px solid var(--line);scroll-margin-top:12px}
+    .media-head{display:grid;grid-template-columns:.9fr 1.1fr;align-items:end;gap:70px;margin-bottom:68px}
+    .media-head h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(40px,5vw,72px);letter-spacing:-.045em;line-height:1;margin:0;font-weight:400}
+    .media-intro{font-size:20px;line-height:1.65;color:var(--muted);max-width:650px;margin:0}
+    .media-group+.media-group{margin-top:68px}
+    .media-group-heading{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+    .media-group-heading h3{font:400 31px/1.2 Georgia,"Times New Roman",serif;margin:0;letter-spacing:-.025em}
+    .media-group-heading p{font-size:15px;line-height:1.6;color:var(--muted);margin:0}
+    .media-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid var(--line)}
+    .media-grid.coverage{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .media-article{display:flex;flex-direction:column;min-width:0;padding:34px 34px 32px 0}
+    .media-article+.media-article{border-left:1px solid var(--line);padding-left:34px}
+    .media-meta{font-size:13px;font-weight:600;letter-spacing:.075em;text-transform:uppercase;color:var(--red);line-height:1.5}
+    .media-article h4{font:400 clamp(22px,2vw,30px)/1.17 Georgia,"Times New Roman",serif;letter-spacing:-.025em;margin:24px 0 13px;overflow-wrap:break-word}
+    .media-article p{font-size:17px;line-height:1.65;color:var(--muted);margin:0 0 27px}
+    .media-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;margin-top:auto}
+    .media-title-link{color:inherit;text-decoration:none;display:block}
+    .media-title-link:hover,.media-title-link:focus-visible{color:var(--red);text-decoration:none}
+    .media-title-link:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+    .media-link{font-size:14px;font-weight:700;text-underline-offset:5px;border-bottom:1px solid var(--line);padding-bottom:4px}
+    .media-link:hover,.media-link:focus-visible{color:var(--red);border-color:var(--red)}
+    .media-language{font-size:13px;color:var(--muted)}
+    body.lang-ko .media-head h2,body.lang-ko .media-group-heading h3,body.lang-ko .media-article h4{font-family:Arial,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;letter-spacing:-.045em}
+    /* Keep the expanded navigation within the existing header. */
+    @media(min-width:1201px){.nav{gap:20px}.nav nav{gap:clamp(12px,1.25vw,20px);font-size:14px;align-items:center}.brand{flex-shrink:0;white-space:nowrap}.nav nav a{white-space:nowrap}.lang-switch{font-size:14px;gap:6px}.lang-btn{font-size:14px}}
+    @media(max-width:1200px){.menu-btn{display:block}.nav nav{display:none;position:absolute;top:78px;left:28px;right:28px;background:rgba(19,32,29,.97);padding:24px;flex-direction:column;gap:18px}.nav nav.open{display:flex}}
+    @media(max-width:900px){.news-media{padding:90px 0}.media-head{grid-template-columns:1fr;gap:22px;margin-bottom:45px}.media-grid.coverage{grid-template-columns:1fr}.media-grid.coverage .media-article{border-left:0;padding:28px 0}.media-grid.coverage .media-article+.media-article{border-top:1px solid var(--line)}}
+    @media(max-width:620px){.news-media{padding:76px 0}.media-grid{grid-template-columns:1fr}.media-article,.media-article+.media-article{padding:28px 0;border-left:0}.media-article+.media-article{border-top:1px solid var(--line)}.media-group+.media-group{margin-top:50px}.media-group-heading{gap:8px}.media-group-heading h3{font-size:27px}.media-intro{font-size:18px}.brand{font-size:12px;gap:8px}.nav{gap:12px}}
+
   </style>
 </head>
 <body>
@@ -549,6 +575,7 @@
     <button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
     <nav>
       <a href="#intelligence" data-i18n="nav_intelligence">Intelligence</a>
+      <a href="#news-media" data-i18n="nav_news">News &amp; Media</a>
       <a href="#bridge" data-i18n="nav_bridge">Switzerland ↔ Korea</a>
       <a href="#market-access" data-i18n="nav_market_access">Solutions</a>
       <a href="#use-cases">Use Cases</a>
@@ -623,12 +650,61 @@
         <div class="label" data-i18n="intelligence_label">Latest intelligence</div>
         <div><h2 data-i18n-html="intelligence_title">What institutions need<br>to understand next.</h2><p class="intelligence-intro" data-i18n="intelligence_intro">Focused analysis on the market shifts shaping institutional digital assets and cross-border capital between Switzerland and Korea.</p></div>
       </div>
-      <div class="intelligence-status" id="intelligence-status" aria-live="polite"></div>
-      <div class="brief-grid" id="ai-brief-grid">
+      <div class="brief-grid">
         <article class="brief"><div class="brief-meta" data-i18n="brief1_meta">Korea · Tokenisation</div><h3 data-i18n="brief1_title">Korea's Token Securities Market</h3><p data-i18n="brief1_copy">What the emerging framework means for international financial institutions and infrastructure providers.</p><a class="brief-link" href="#contact" data-i18n="read_brief">Discuss the brief ↗</a></article>
         <article class="brief"><div class="brief-meta" data-i18n="brief2_meta">Asset Management</div><h3 data-i18n="brief2_title">European Market Expansion</h3><p data-i18n="brief2_copy">European market access, product strategy, institutional distribution and local partnerships.</p><a class="brief-link" href="#contact" data-i18n="read_analysis">Discuss the analysis ↗</a></article>
         <article class="brief"><div class="brief-meta" data-i18n="brief3_meta">Market Infrastructure</div><h3 data-i18n="brief3_title">Where Switzerland and Korea Complement Each Other</h3><p data-i18n="brief3_copy">Mapping product, banking, custody, distribution and technology capabilities.</p><a class="brief-link" href="#contact" data-i18n="explore_theme">Explore the theme ↗</a></article>
         <article class="brief"><div class="brief-meta" data-i18n="brief4_meta">Digital Money</div><h3 data-i18n="brief4_title">From CBDC to Stablecoins</h3><p data-i18n="brief4_copy">Korea's evolving institutional money infrastructure and its cross-border relevance.</p><a class="brief-link" href="#contact" data-i18n="read_brief">Discuss the brief ↗</a></article>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="news-media" id="news-media" aria-labelledby="media-heading">
+    <div class="wrap">
+      <div class="media-head">
+        <div><h2 id="media-heading" data-i18n="media_title">News & Media</h2></div>
+        <p class="media-intro" data-i18n="media_intro">Published insights and institutional media engagement connecting Switzerland and Korea.</p>
+      </div>
+      <div class="media-group" id="crypto-insights">
+        <div class="media-group-heading"><h3 data-i18n="media_columns">Crypto Insights</h3><p data-i18n="media_author">Columns by Ji Young (Rosa) Suk · Founder, Swiss Digital Asset Hub</p></div>
+        <div class="media-grid columns">
+          <article class="media-article">
+          <div class="media-meta" data-i18n="media1_meta">Herald Business · 10 Dec 2026</div>
+          <h4><a class="media-title-link" href="https://biz.heraldcorp.com/article/10965697" target="_blank" rel="noopener noreferrer" data-i18n="media1_title">Switzerland’s First Bitcoin ETF: What Korea Needs to Prepare</a></h4>
+          <p data-i18n="media1_copy">Lessons from Switzerland’s fund structure, custody framework and investor protection for Korea’s emerging spot Bitcoin ETF market.</p>
+          <div class="media-actions"><a href="https://biz.heraldcorp.com/article/10965697" target="_blank" rel="noopener noreferrer" class="media-link"><span data-i18n="media_read">Read original article</span></a><span class="media-language" data-i18n="media_language_ko">Korean original</span></div>
+        </article>
+          <article class="media-article">
+          <div class="media-meta" data-i18n="media2_meta">Herald Business · 5 Nov 2026</div>
+          <h4><a class="media-title-link" href="https://biz.heraldcorp.com/article/10926996" target="_blank" rel="noopener noreferrer" data-i18n="media2_title">How Switzerland Became a Global Leader in Digital Asset Finance</a></h4>
+          <p data-i18n="media2_copy">How regulation, banking infrastructure and regional innovation helped integrate digital assets into the Swiss financial system.</p>
+          <div class="media-actions"><a href="https://biz.heraldcorp.com/article/10926996" target="_blank" rel="noopener noreferrer" class="media-link"><span data-i18n="media_read">Read original article</span></a><span class="media-language" data-i18n="media_language_ko">Korean original</span></div>
+        </article>
+        </div>
+      </div>
+      <div class="media-group" id="media-coverage">
+        <div class="media-group-heading"><h3 data-i18n="media_coverage">Media &amp; Institutional Engagement</h3><p data-i18n="media_coverage_desc">Interviews and articles organised or facilitated by Swiss Digital Asset Hub.</p></div>
+        <div class="media-grid coverage">
+          <article class="media-article">
+          <div class="media-meta" data-i18n="media3_meta">Herald Business · 22 Oct 2026</div>
+          <h4><a class="media-title-link" href="https://mbiz.heraldcorp.com/article/10910217" target="_blank" rel="noopener noreferrer" data-i18n="media3_title">Blockchain Banking: Integration Is the Key</a></h4>
+          <p data-i18n="media3_copy">Bank Frick discusses the role of banks in tokenisation and the integration of blockchain with traditional financial services.</p>
+          <div class="media-actions"><a href="https://mbiz.heraldcorp.com/article/10910217" target="_blank" rel="noopener noreferrer" class="media-link"><span data-i18n="media_read">Read original article</span></a><span class="media-language" data-i18n="media_language_en">English article</span></div>
+        </article>
+          <article class="media-article">
+          <div class="media-meta" data-i18n="media4_meta">Herald Business · 14 Dec 2025</div>
+          <h4><a class="media-title-link" href="https://biz.heraldcorp.com/article/10635595" target="_blank" rel="noopener noreferrer" data-i18n="media4_title">Digital Asset Regulation and Korea’s Stablecoin Strategy</a></h4>
+          <p data-i18n="media4_copy">An interview with Ha Tae-keung, President of the Korea Insurance Institute, on institutional access and a national vision for KRW stablecoins.</p>
+          <div class="media-actions"><a href="https://biz.heraldcorp.com/article/10635595" target="_blank" rel="noopener noreferrer" class="media-link"><span data-i18n="media_read">Read original article</span></a><span class="media-language" data-i18n="media_language_ko">Korean original</span></div>
+        </article>
+          <article class="media-article">
+          <div class="media-meta" data-i18n="media5_meta">The Korea Herald · 2 Nov 2025</div>
+          <h4><a class="media-title-link" href="https://www.koreaherald.com/article/10606864" target="_blank" rel="noopener noreferrer" data-i18n="media5_title">From hype to design: How blockchain has entered its age of realism</a></h4>
+          <p data-i18n="media5_copy">University of Zurich Professor Claudio J. Tessone discusses economic design, education and the future of blockchain integration.</p>
+          <div class="media-actions"><a href="https://www.koreaherald.com/article/10606864" target="_blank" rel="noopener noreferrer" class="media-link"><span data-i18n="media_read">Read original article</span></a><span class="media-language" data-i18n="media_language_en">English article</span></div>
+        </article>
+        </div>
       </div>
     </div>
   </section>
@@ -793,6 +869,32 @@
 <script>
 const translations={
 en:{
+nav_news:"News & Media",
+media_title:"News & Media",
+media_intro:"Published insights and institutional media engagement connecting Switzerland and Korea.",
+media_columns:"Crypto Insights",
+media_author:"Columns by Ji Young (Rosa) Suk · Founder, Swiss Digital Asset Hub",
+media_coverage:"Media & Institutional Engagement",
+media_coverage_desc:"Interviews and articles organised or facilitated by Swiss Digital Asset Hub.",
+media_read:"Read original article",
+media_language_ko:"Korean original",
+media_language_en:"English article",
+media1_meta:"Herald Business · 10 Dec 2026",
+media1_title:"Switzerland’s First Bitcoin ETF: What Korea Needs to Prepare",
+media1_copy:"Lessons from Switzerland’s fund structure, custody framework and investor protection for Korea’s emerging spot Bitcoin ETF market.",
+media2_meta:"Herald Business · 5 Nov 2026",
+media2_title:"How Switzerland Became a Global Leader in Digital Asset Finance",
+media2_copy:"How regulation, banking infrastructure and regional innovation helped integrate digital assets into the Swiss financial system.",
+media3_meta:"Herald Business · 22 Oct 2026",
+media3_title:"Blockchain Banking: Integration Is the Key",
+media3_copy:"Bank Frick discusses the role of banks in tokenisation and the integration of blockchain with traditional financial services.",
+media4_meta:"Herald Business · 14 Dec 2025",
+media4_title:"Digital Asset Regulation and Korea’s Stablecoin Strategy",
+media4_copy:"An interview with Ha Tae-keung, President of the Korea Insurance Institute, on institutional access and a national vision for KRW stablecoins.",
+media5_meta:"The Korea Herald · 2 Nov 2025",
+media5_title:"From hype to design: How blockchain has entered its age of realism",
+media5_copy:"University of Zurich Professor Claudio J. Tessone discusses economic design, education and the future of blockchain integration.",
+
 nav_intelligence:"Intelligence",nav_about:"About",nav_bridge:"Switzerland ↔ Korea",nav_expertise:"Expertise",nav_market_access:"Market Access",nav_advisory:"Advisory",nav_founder:"Founder",nav_contact:"Contact",
 hero_label:"Korea ↔ Europe · Institutional Digital Finance",hero_title:"From opportunity.<br>To regulated execution.",
 intro_label:"Our point of view",intro_title:"Institutional opportunities need the right structure, partners and execution.",intro_copy:"Swiss Digital Asset Hub works between Korea and Europe to turn institutional opportunities into executable business. We combine market intelligence, institutional origination and cross-border execution across capital markets, banking, tokenisation, settlement and financial infrastructure.",
@@ -809,6 +911,32 @@ leadership_label:"Founder & Switzerland–Korea specialist",leadership_role:"Fou
 contact_label:"Start a conversation",contact_title:"Two markets.<br>One conversation to begin.",contact_services:"Institutional digital assets · Investment products · Tokenisation · Market entry · Institutional origination",contact_region:"Switzerland / Korea"
 },
 ko:{
+nav_news:"뉴스 & 미디어",
+media_title:"뉴스 & 미디어",
+media_intro:"스위스와 한국의 디지털자산 금융을 연결하는 전문 칼럼과 기관 미디어 교류.",
+media_columns:"크립토 인사이트",
+media_author:"기고: 석지영 (Rosa Suk) · 스위스 디지털 에셋 허브 대표",
+media_coverage:"미디어 & 기관 교류",
+media_coverage_desc:"스위스 디지털 에셋 허브가 기획·주선한 인터뷰 및 기사.",
+media_read:"원문 기사 읽기",
+media_language_ko:"한국어 원문",
+media_language_en:"영문 기사",
+media1_meta:"헤럴드경제 · 2026년 12월 10일",
+media1_title:"스위스 첫 비트코인 ETF, 한국이 준비해야 할 것 [크립토 인사이트]",
+media1_copy:"스위스의 펀드 구조, 수탁 체계 및 투자자 보호를 통해 한국의 비트코인 현물 ETF 시장에 필요한 제도적 기반을 살펴봅니다.",
+media2_meta:"헤럴드경제 · 2026년 11월 5일",
+media2_title:"스위스는 어떻게 디지털자산 금융의 선도국가가 되었나",
+media2_copy:"규제의 발전, 은행 인프라와 지역 혁신이 스위스 금융시스템에 디지털자산을 통합한 과정을 분석합니다.",
+media3_meta:"헤럴드경제 · 2026년 10월 22일",
+media3_title:"블록체인과 은행의 통합 — Bank Frick 인터뷰",
+media3_copy:"Bank Frick의 시각에서 토큰화와 기존 금융서비스를 연결하는 은행의 역할을 살펴봅니다.",
+media4_meta:"헤럴드경제 · 2025년 12월 14일",
+media4_title:"크립토 선진국은 기업부터 개방 — 원화스테이블코인 국가비전",
+media4_copy:"하태경 보험연수원장이 기업의 디지털자산 시장 참여와 원화 스테이블코인 국가비전을 설명합니다.",
+media5_meta:"코리아헤럴드 · 2025년 11월 2일",
+media5_title:"블록체인의 현실주의 시대: 투기에서 경제적 설계로",
+media5_copy:"취리히대학교 Claudio J. Tessone 교수의 블록체인 경제설계, 교육, 금융 및 기술 통합에 관한 인터뷰.",
+
 nav_intelligence:"인텔리전스",nav_about:"소개",nav_bridge:"스위스 ↔ 한국",nav_expertise:"전문 분야",nav_market_access:"기관 비즈니스 개발",nav_advisory:"어드바이저리",nav_founder:"설립자",nav_contact:"문의",
 hero_label:"한국 ↔ 유럽 · 기관 디지털금융",hero_title:"기회에서.<br>실행 가능한 비즈니스로.",
 intro_label:"우리의 관점",intro_title:"디지털 금융은 빠르게 변화합니다. 신뢰는 오랜 시간에 걸쳐 만들어집니다.",
@@ -857,29 +985,6 @@ menuBtn.addEventListener("click",()=>{const open=mobileNav.classList.toggle("ope
 mobileNav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{mobileNav.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");menuBtn.textContent="☰"}));
 document.getElementById("year").textContent=new Date().getFullYear();
 setLanguage(localStorage.getItem("sdah-language")||"en");
-
-// Approved articles only: data/articles.json is updated after editorial PR merge.
-const sdahNews={items:[]};
-function renderSdahNews(){
- const grid=document.getElementById('ai-brief-grid'), status=document.getElementById('intelligence-status');
- if(!grid || !sdahNews.items.length)return;
- const ko=document.documentElement.lang==='ko';
- grid.replaceChildren();
- sdahNews.items.slice(0,4).forEach(a=>{
-   const card=document.createElement('article');card.className='brief';
-   const meta=document.createElement('div');meta.className='brief-meta';meta.textContent=(a.category||'Swiss Finance')+' · '+(a.published_at||'').slice(0,10);
-   const title=document.createElement('h3');title.textContent=(ko?a.title_ko:a.title_en)||a.title_en;
-   const summary=document.createElement('p');summary.textContent=(ko?a.summary_ko:a.summary_en)||a.summary_en;
-   const link=document.createElement('a');link.className='brief-link';link.href='intelligence.html?article='+encodeURIComponent(a.id);link.textContent=ko?'분석 읽기 ↗':'Read analysis ↗';
-   card.append(meta,title,summary,link);grid.append(card);
- });
- status.textContent=ko?'SDAH가 검토하고 승인한 스위스 금융시장 분석':'Swiss market analysis reviewed and approved by SDAH';
-}
-fetch('data/articles.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('No feed');return r.json()}).then(data=>{
- sdahNews.items=Array.isArray(data.articles)?data.articles:[];renderSdahNews();
-}).catch(()=>{/* preserve original editorial cards when no approved feed */});
-const originalSetLanguage=setLanguage;
-setLanguage=function(lang){originalSetLanguage(lang);renderSdahNews()};
 </script>
 </body>
 </html>
